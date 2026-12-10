@@ -10,7 +10,8 @@ orphans** that pile up over time, plus read scenes and activity history.
 It talks to Amazon's internal Alexa cloud API via
 [`alexa-remote2`](https://github.com/Apollon77/alexa-remote).
 
-> ### ⚠️ Disclaimer
+> ## ⚠️ Disclaimer
+>
 > This project is **not affiliated with, endorsed by, or supported by Amazon.** There is **no
 > official public API** for managing Alexa routines or smart-home devices — this tool uses the
 > same **undocumented, reverse-engineered** endpoints the Alexa app uses, and may break at any
@@ -42,7 +43,7 @@ It is **read-only by default**. Destructive tools are only registered when you e
 
 ## Requirements
 
-- **Node ≥ 20** (compiles with `tsc` to `dist/`, then runs on plain Node — no bundler).
+- **Node ≥ 22** (compiles with `tsc` to `dist/`, then runs on plain Node, no bundler).
 - An Amazon account with **app-based 2FA** (SMS/email OTP no longer works with Amazon's login).
 - Log in from a device/browser **without** the Alexa app installed (otherwise Amazon deep-links
   into the app instead of finishing the web login).
