@@ -1,0 +1,22 @@
+# Daily bumps for GitHub Actions pins and npm dependencies; 3-day cooldown.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: "chore"
+    ignore:
+      # Interim (dev-env#229): our -vX.Y.Z tags let Dependabot propose an older tag.
+      - dependency-name: "smartwatermelon/github-workflows*"
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: "chore"
